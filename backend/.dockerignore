@@ -1,0 +1,17 @@
+# 构建上下文排除项：避免把密钥、虚拟环境、运行时数据打进镜像
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+data/
+uploads/
+chroma*/
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.sqlite3
+*.db

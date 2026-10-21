@@ -1,0 +1,87 @@
+# ============================================================
+# 企业本地 RAG 问答助手 — Git 忽略规则
+# 核心原则：密钥、虚拟环境、运行时数据、构建产物 一律不入库
+# ============================================================
+
+# ---------- 密钥与本地配置（最重要）----------
+# backend/.env 里有 MODEL_API_KEY、SECRET_KEY、管理员密码，绝不能提交
+.env
+.env.local
+.env.*.local
+backend/.env
+
+# 模板文件必须保留
+!backend/.env.example
+!*.env.example
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/venv/
+venv/
+.venv/
+env/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+
+# ---------- 运行时数据 ----------
+# 数据库、上传文件、多套 ChromaDB 向量目录
+backend/data/
+data/
+*.db
+*.sqlite3
+backend/uploads/
+chroma*/
+chroma_store/
+chroma_fresh/
+chroma_abs/
+
+# ---------- 日志 ----------
+*.log
+logs/
+
+# ---------- 调试/评测产物 ----------
+# 评测集 dataset.json 需要入库，结果文件不入库
+backend/result*.txt
+backend/response.txt
+backend/eval/result*.json
+
+# ---------- 前端 ----------
+node_modules/
+frontend/dist/
+frontend/.vite/
+# vue-tsc -b 会把 vite.config.ts 编译成同名 .js/.d.ts，属产物
+frontend/vite.config.js
+frontend/vite.config.d.ts
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---------- 编辑器与系统 ----------
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- 其他 ----------
+*.bak
+*.tmp
+*.orig
+
+# 说明：.workbuddy/ 存放项目记忆与内部笔记，不属于项目源码
+.workbuddy/

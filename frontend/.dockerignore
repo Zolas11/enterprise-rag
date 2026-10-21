@@ -1,0 +1,12 @@
+# 构建上下文排除项
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+.env
+.env.*
+!.env.example
+npm-debug.log*
+pnpm-debug.log*

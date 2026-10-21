@@ -1,0 +1,212 @@
+[
+  {
+    "id": "q01",
+    "question": "公司上班时间和午休时间分别是什么？",
+    "gold_doc": "HR员工手册.md",
+    "gold_answer": "上班09:00-12:00，下班13:30-18:00，午休12:00-13:30",
+    "should_answer": true
+  },
+  {
+    "id": "q02",
+    "question": "迟到多久以内不扣薪？超过怎么罚？",
+    "gold_doc": "HR员工手册.md",
+    "gold_answer": "15分钟内不扣薪，超过每次扣50元，连续3次按旷工一天",
+    "should_answer": true
+  },
+  {
+    "id": "q03",
+    "question": "周末加班的加班费怎么算？",
+    "gold_doc": "HR员工手册.md",
+    "gold_answer": "基本时薪2.0倍",
+    "should_answer": true
+  },
+  {
+    "id": "q04",
+    "question": "工龄5年的员工有多少天年假？",
+    "gold_doc": "HR员工手册.md",
+    "gold_answer": "5年工龄对应5天年假",
+    "should_answer": true
+  },
+  {
+    "id": "q05",
+    "question": "员工离职需要提前多少天申请？试用期呢？",
+    "gold_doc": "HR员工手册.md",
+    "gold_answer": "正式员工提前30天，试用期提前3天",
+    "should_answer": true
+  },
+  {
+    "id": "q06",
+    "question": "绩效奖金S档和A档分别发多少？",
+    "gold_doc": "HR员工手册.md",
+    "gold_answer": "S档30%，A档20%",
+    "should_answer": true
+  },
+  {
+    "id": "q07",
+    "question": "公司餐补和交通补贴标准是多少？",
+    "gold_doc": "HR员工手册.md",
+    "gold_answer": "餐补20元/工作日，交通补贴200元/月",
+    "should_answer": true
+  },
+  {
+    "id": "q08",
+    "question": "密码长度至少多少位？有效期多少天？",
+    "gold_doc": "IT安全管理制度.md",
+    "gold_answer": "至少12位，有效期90天",
+    "should_answer": true
+  },
+  {
+    "id": "q09",
+    "question": "哪些系统必须开启多因素认证MFA？",
+    "gold_doc": "IT安全管理制度.md",
+    "gold_answer": "VPN、生产服务器SSH、数据库后台、云平台控制台、代码仓库GitLab",
+    "should_answer": true
+  },
+  {
+    "id": "q10",
+    "question": "VPN连接超时多久自动断开？",
+    "gold_doc": "IT安全管理制度.md",
+    "gold_answer": "8小时",
+    "should_answer": true
+  },
+  {
+    "id": "q11",
+    "question": "员工离职当天账号什么时候关闭？",
+    "gold_doc": "IT安全管理制度.md",
+    "gold_answer": "当天18:00前关闭所有系统账号",
+    "should_answer": true
+  },
+  {
+    "id": "q12",
+    "question": "数据库备份策略是什么？保留多久？",
+    "gold_doc": "IT安全管理制度.md",
+    "gold_answer": "每日凌晨2:00全量备份，日备份保留7天，周备份4周，月备份12个月",
+    "should_answer": true
+  },
+  {
+    "id": "q13",
+    "question": "哪些属于绝密级别数据？",
+    "gold_doc": "IT安全管理制度.md",
+    "gold_answer": "源代码、核心算法、财务报表",
+    "should_answer": true
+  },
+  {
+    "id": "q14",
+    "question": "报销超过5000元需要谁审批？",
+    "gold_doc": "财务报销管理制度.md",
+    "gold_answer": "总经理审批",
+    "should_answer": true
+  },
+  {
+    "id": "q15",
+    "question": "普通员工去北京出差的住宿标准是多少？",
+    "gold_doc": "财务报销管理制度.md",
+    "gold_answer": "北京属一线城市，普通员工350元/晚",
+    "should_answer": true
+  },
+  {
+    "id": "q16",
+    "question": "差旅预付款最多能借多少？出差后多久核销？",
+    "gold_doc": "财务报销管理制度.md",
+    "gold_answer": "不超过预算80%，归来后15天内核销",
+    "should_answer": true
+  },
+  {
+    "id": "q17",
+    "question": "招待费酒水费不超过多少比例？",
+    "gold_doc": "财务报销管理制度.md",
+    "gold_answer": "不超过招待总金额30%",
+    "should_answer": true
+  },
+  {
+    "id": "q18",
+    "question": "跨年度费用报销截止什么时候？",
+    "gold_doc": "财务报销管理制度.md",
+    "gold_answer": "次年1月15日前",
+    "should_answer": true
+  },
+  {
+    "id": "q19",
+    "question": "会议室怎么预约？洽谈室限时多久？",
+    "gold_doc": "行政管理制度.md",
+    "gold_answer": "企业微信提前1小时预约，洽谈室限2小时",
+    "should_answer": true
+  },
+  {
+    "id": "q20",
+    "question": "吸烟区在哪里？违规罚款多少？",
+    "gold_doc": "行政管理制度.md",
+    "gold_answer": "B座1楼指定区域，违规罚款200元",
+    "should_answer": true
+  },
+  {
+    "id": "q21",
+    "question": "私车公用按里程补贴多少？",
+    "gold_doc": "行政管理制度.md",
+    "gold_answer": "1.5元/公里（含油费过路费）",
+    "should_answer": true
+  },
+  {
+    "id": "q22",
+    "question": "法定节假日值班补贴多少？",
+    "gold_doc": "行政管理制度.md",
+    "gold_answer": "每人每天补贴300元",
+    "should_answer": true
+  },
+  {
+    "id": "q23",
+    "question": "价值多少以上的设备列为固定资产？多久盘点一次？",
+    "gold_doc": "行政管理制度.md",
+    "gold_answer": "2000元以上列为固定资产，每半年盘点",
+    "should_answer": true
+  },
+  {
+    "id": "q24",
+    "question": "供应商考核指标和权重是什么？",
+    "gold_doc": "行政管理制度.md",
+    "gold_answer": "质量40%、价格30%、交期20%、服务10%",
+    "should_answer": true
+  },
+  {
+    "id": "q25",
+    "question": "RAGPro的嵌入模型是什么？向量维度多少？",
+    "gold_doc": "RAGPro产品技术手册.md",
+    "gold_answer": "BGE-M3，1024维",
+    "should_answer": true
+  },
+  {
+    "id": "q26",
+    "question": "RAGPro推荐的生产环境硬件配置是什么？",
+    "gold_doc": "RAGPro产品技术手册.md",
+    "gold_answer": "8核16GB，200GB SSD",
+    "should_answer": true
+  },
+  {
+    "id": "q27",
+    "question": "问答返回未找到相关依据的可能原因有哪些？",
+    "gold_doc": "RAGPro产品技术手册.md",
+    "gold_answer": "未上传文档/阈值过高/索引未完成/分块不匹配",
+    "should_answer": true
+  },
+  {
+    "id": "q28",
+    "question": "公司年假可以转让给同事吗？",
+    "gold_doc": null,
+    "gold_answer": null,
+    "should_answer": false
+  },
+  {
+    "id": "q29",
+    "question": "公司股票代码是多少？",
+    "gold_doc": null,
+    "gold_answer": null,
+    "should_answer": false
+  },
+  {
+    "id": "q30",
+    "question": "食堂菜单上有什么菜？",
+    "gold_doc": null,
+    "gold_answer": null,
+    "should_answer": false
+  }
+]
